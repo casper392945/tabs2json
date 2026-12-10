@@ -43802,6 +43802,50 @@
     "og:type": "article"
   },
   {
+    "hostname": "www.comss.ru",
+    "url": "https://www.comss.ru/page.php?id=23353",
+    "title": "Gemini 4 в OpenCode без API-ключа: как войти с Google AI Ultra",
+    "date": "2026-12-10T08:11:51.994+06:00",
+    "og:title": "Gemini 4 в OpenCode без API-ключа: как войти с Google AI Ultra",
+    "og:image": "https://www.comss.ru/i/img/102026/comss-google-ai-ultra-opencode-1-stage-20261210-0805a1.jpg?class=cover",
+    "og:description": "Google запустила пилот до 9 января 2027 года с доступом к Gemini 4 Carbon, Neon, Hydrogen и 3.5 Flash-Lite в семи сторонних ИИ-агентах. Для них выделена отдельная месячная квота без расхода лимитов Antigravity, приложения Gemini и AI Studio. Подключение доступно личным аккаунтам AI Ultra; права ограничены инференсом",
+    "og:url": "https://www.comss.ru/page.php?id=23353",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.comss.ru",
+    "url": "https://www.comss.ru/page.php?id=23354",
+    "title": "Релиз Zorin OS 18.2: ядро Linux 7, Wine 11 и Brave Origin",
+    "date": "2026-12-10T08:11:51.982+06:00",
+    "og:title": "Релиз Zorin OS 18.2: ядро Linux 7, Wine 11 и Brave Origin",
+    "og:image": "https://www.comss.ru/i/img/2026-12-10/comss-zorin-os-18-2-discover-1500x1000-20261210.jpg?class=cover",
+    "og:description": "Zorin OS 18.2 вышла для тех, кто ищет замену Windows 10. Версия 18 уже собрала более 6 миллионов загрузок. В систему вошли Wine 11, восемь аналогов шрифтов Office, браузер Brave Origin и LibreOffice 26.8. Ядро Linux 7 улучшило совместимость с новыми ноутбуками и ПК",
+    "og:url": "https://www.comss.ru/page.php?id=23354",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.comss.ru",
+    "url": "https://www.comss.ru/page.php?id=23355",
+    "title": "В iMazing впервые добавлена полноценная поддержка Android-смартфонов на Windows и macOS",
+    "date": "2026-12-10T08:11:51.971+06:00",
+    "og:title": "В iMazing впервые добавлена полноценная поддержка Android-смартфонов на Windows и macOS",
+    "og:image": "https://www.comss.ru/i/img/122026/2026-12-10-imazing-3-7-android.jpg?class=cover",
+    "og:description": "В iMazing 3.7.0 для Windows и macOS появилась полноценная поддержка Android-устройств по USB (MTP и ADB): управление фото, сообщениями SMS/MMS/RCS, WhatsApp, приложениями и APK, файловой системой и инструментами диагностики в едином интерфейсе",
+    "og:url": "https://www.comss.ru/page.php?id=23355",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.comss.ru",
+    "url": "https://www.comss.ru/page.php?id=23356",
+    "title": "Microsoft представила приложение Dynamic Backgrounds для создания анимированных фонов Xbox Series X и S",
+    "date": "2026-12-10T08:11:51.959+06:00",
+    "og:title": "Microsoft представила приложение Dynamic Backgrounds для создания анимированных фонов Xbox Series X и S",
+    "og:image": "https://www.comss.ru/i/img/122026/2026-12-10-comss-xbox-dynamic-backgrounds.jpg?class=cover",
+    "og:description": "Участники программы Xbox Insider уже могут скачать приложение Dynamic Backgrounds для Windows 11, чтобы создавать собственные анимированные фоны и переносить их на консоль",
+    "og:url": "https://www.comss.ru/page.php?id=23356",
+    "og:type": "article"
+  },
+  {
     "hostname": "www.creativebloq.com",
     "url": "https://www.creativebloq.com/advice/this-super-helpful-3d-printing-tool-is-still-20-percent-off",
     "title": "This Sander might be my new favourite 3D printing tool | Creative Bloq",
@@ -45889,6 +45933,28 @@
     "og:image": "https://www.deskmodder.de/blog/wp-content/uploads/2019/10/adventskalender-2019.png",
     "og:description": "Audials TV Recorder 2027 ist eine Auskopplung von Audials One und beinhaltet, wie der Name schon sagt, die Möglichkeit, TV‑Sendungen nicht nur zu sehen, sondern auch aufzunehmen. TV-Kanäle, Streams oder Podcasts können durchforstet werden und zeitgesteuert aufgenommen werden. Damit nach…",
     "og:url": "https://www.deskmodder.de/blog/2026/12/10/heute-im-adventskalender-audials-tv-recorder-2027-giveaway/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.deskmodder.de",
+    "url": "https://www.deskmodder.de/blog/2026/12/10/sysinternals-neue-updates-fuer-autologon-autoruns-process-explorer-sysmon-regjump-und-vielen-mehr/",
+    "title": "Sysinternals: New updates for Autologon, Autoruns, Process Explorer, Sysmon, RegJump and many more - Deskmodder.de",
+    "date": "2026-12-10T08:11:52.041+06:00",
+    "og:title": "Sysinternals: Neue Updates für Autologon, Autoruns, Process Explorer, Sysmon, RegJump und vielen mehr",
+    "og:image": "https://www.deskmodder.de/blog/wp-content/uploads/2023/06/sysinternals-logo.png",
+    "og:description": "Gestern Abend wurden zahlreiche Updates für einzelne Module der Sysinternals bereitgestellt. Für Sysmon 15.3 ist es auch ein Wechsel auf Rust. Autologon hat auch mal ein Update auf die Version 3.11 erhalten. Hier wurden kleinere Fehler korrigiert. Das war natürlich…",
+    "og:url": "https://www.deskmodder.de/blog/2026/12/10/sysinternals-neue-updates-fuer-autologon-autoruns-process-explorer-sysmon-regjump-und-vielen-mehr/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.deskmodder.de",
+    "url": "https://www.deskmodder.de/blog/2026/12/10/unigetui-2027-1-0-nutzt-jetzt-auch-den-microsoft-store-uv-und-macports-als-paketmanager/",
+    "title": "UniGetUI 2027.1.0 now also uses the Microsoft Store, \"uv\" and MacPorts as parcel manager - Deskmodder.de",
+    "date": "2026-12-10T08:11:52.013+06:00",
+    "og:title": "UniGetUI 2027.1.0 nutzt jetzt auch den Microsoft Store, \"uv\" und MacPorts als Paketmanager",
+    "og:image": "https://www.deskmodder.de/blog/wp-content/uploads/2024/05/unigetui-logo.jpg",
+    "og:description": "Gestern wurde gerade Winget (Windows Package Manager) in der Version 1.30.320 als neue Stable bereitgestellt. Heute folgt auch gleich UniGetUI. Ein Paketmanager mit einer grafischen Oberfläche. Diesmal in der Version 2027.1.0. Nach dem letzten Update wurden einige Abstürze gemeldet. Die…",
+    "og:url": "https://www.deskmodder.de/blog/2026/12/10/unigetui-2027-1-0-nutzt-jetzt-auch-den-microsoft-store-uv-und-macports-als-paketmanager/",
     "og:type": "article"
   },
   {
