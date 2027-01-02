@@ -364,6 +364,17 @@
   },
   {
     "hostname": "betalist.com",
+    "url": "https://betalist.com/startups/ahalumi",
+    "title": "AhaLumi: Swap faces in photos, videos, and GIFs in seconds | BetaList",
+    "date": "2027-01-01T19:47:33.118+06:00",
+    "og:title": "AhaLumi: Swap faces in photos, videos, and GIFs in seconds",
+    "og:image": "https://resize.imagekit.co/MaMh6RIadhUvFlQlJycas-c1Zvtk4m1mvljxNvVFB2s/plain/s3://betalist-production/83zp727kb6776kdlnqhdoa5o7ssw",
+    "og:description": "Swap faces in photos, videos, and GIFs in seconds",
+    "og:url": "https://betalist.com/startups/ahalumi",
+    "og:type": "article,"
+  },
+  {
+    "hostname": "betalist.com",
     "url": "https://betalist.com/startups/billionsend",
     "title": "BillionSend: Send campaigns, automations, and transactional | BetaList",
     "date": "2027-01-01T03:19:54.529+06:00",
@@ -441,6 +452,17 @@
   },
   {
     "hostname": "betalist.com",
+    "url": "https://betalist.com/startups/orbitwrite",
+    "title": "Orbitwrite: One social media workspace for you and your AI | BetaList",
+    "date": "2027-01-01T19:47:33.029+06:00",
+    "og:title": "Orbitwrite: One social media workspace for you and your AI agent",
+    "og:image": "https://resize.imagekit.co/ppAS_TwvAnoDRgzv0KrJcpa79ZmeQi-4rV8WKC-CY8A/plain/s3://betalist-production/j7932re7aq0m2aag0uigwskldg58",
+    "og:description": "One social media workspace for you and your AI agent",
+    "og:url": "https://betalist.com/startups/orbitwrite",
+    "og:type": "article,"
+  },
+  {
+    "hostname": "betalist.com",
     "url": "https://betalist.com/startups/pagelock-reader",
     "title": "PageLock Reader: Kids read classics and learn words before | BetaList",
     "date": "2027-01-01T03:19:54.707+06:00",
@@ -492,6 +514,17 @@
     "og:image": "https://resize.imagekit.co/1eYp1bD4RTMEMsHpPV7KsTBetXUEZYKOT3glNyXIeXY/plain/s3://betalist-production/71t8t8tl587n4rxvrfsr3frtg7bh",
     "og:description": "A privacy layer for text and messages on iPhone",
     "og:url": "https://betalist.com/startups/sealbox",
+    "og:type": "article,"
+  },
+  {
+    "hostname": "betalist.com",
+    "url": "https://betalist.com/startups/tendergrid",
+    "title": "TenderGrid: Find energy and power tenders worldwide and | BetaList",
+    "date": "2027-01-01T19:47:33.071+06:00",
+    "og:title": "TenderGrid: Find energy and power tenders worldwide and track your",
+    "og:image": "https://resize.imagekit.co/AN9mgbBiPSITs-bZ_sWvq0WdOpZRmQkqvaJ2doVNSbc/plain/s3://betalist-production/y0nej074tn3widht34essiq6g1ui",
+    "og:description": "Find energy and power tenders worldwide and track your bids for free",
+    "og:url": "https://betalist.com/startups/tendergrid",
     "og:type": "article,"
   },
   {
@@ -914,6 +947,17 @@
   },
   {
     "hostname": "fstoppers.com",
+    "url": "https://fstoppers.com/education/why-big-softbox-can-flatten-textured-food-shot-906339",
+    "title": "Why a Big Softbox Flattens Textured Food Shots | Fstoppers",
+    "date": "2027-01-01T19:47:36.144+06:00",
+    "og:title": "Why a Big Softbox Flattens Textured Food Shots | Fstoppers",
+    "og:image": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/thumbnail_115.jpg.webp?itok=vovWIc-U",
+    "og:description": "Karl Taylor lights a matte cheese board with a small Broncolor box and fiber optics, and shows a quick lamp test for choosing the right light size for food.",
+    "og:url": "https://fstoppers.com/education/why-big-softbox-can-flatten-textured-food-shot-906339",
+    "og:type": "article"
+  },
+  {
+    "hostname": "fstoppers.com",
     "url": "https://fstoppers.com/education/why-most-your-composition-happens-press-shutter-906338",
     "title": "Why Most Composition Happens Before the Shutter | Fstoppers",
     "date": "2027-01-01T14:12:00.173+06:00",
@@ -921,6 +965,17 @@
     "og:image": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/thumbnail_114.jpg.webp?itok=gXdzlnZZ",
     "og:description": "Adam Gibbs shows how he settles a frame by working out what caught his eye before he shoots, using examples from ice, bunchberry and Canadian Rockies snow.",
     "og:url": "https://fstoppers.com/education/why-most-your-composition-happens-press-shutter-906338",
+    "og:type": "article"
+  },
+  {
+    "hostname": "fstoppers.com",
+    "url": "https://fstoppers.com/education/working-scene-st-pauls-cathedral-front-steps-south-bank-906340",
+    "title": "St. Paul's Cathedral Beyond the Postcard Shot | Fstoppers",
+    "date": "2027-01-01T19:47:36.05+06:00",
+    "og:title": "St. Paul's Cathedral Beyond the Postcard Shot | Fstoppers",
+    "og:image": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/thumbnail_116.jpg.webp?itok=Sx0RLP69",
+    "og:description": "Roman Fox walks a route from the cathedral steps to the South Bank, getting past the postcard view with reflections, long exposures and architectural details.",
+    "og:url": "https://fstoppers.com/education/working-scene-st-pauls-cathedral-front-steps-south-bank-906340",
     "og:type": "article"
   },
   {
@@ -2608,6 +2663,17 @@
   },
   {
     "hostname": "petapixel.com",
+    "url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
+    "title": "One Camera I Want Every Brand to Launch in 2027 | PetaPixel",
+    "date": "2027-01-01T19:47:35.95+06:00",
+    "og:title": "One Camera I Want Every Brand to Launch in 2027",
+    "og:image": "https://petapixel.com/assets/uploads/2027/01/camera-wishes-2027-featured.jpg",
+    "og:description": "These are my (realistic) wishes for every camera company in 2027. A look at one particular camera that each brand should launch this year.",
+    "og:url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "petapixel.com",
     "url": "https://petapixel.com/2027/01/01/start-2027-with-these-camera-and-photography-gear-deals/",
     "title": "Start 2027 With These Camera and Photography Gear Deals | PetaPixel",
     "date": "2027-01-01T13:21:08.089+06:00",
@@ -3191,6 +3257,17 @@
   },
   {
     "hostname": "t-j.ru",
+    "url": "https://t-j.ru/news/prava-bez-poshliny/",
+    "title": "Людей с инвалидностью первой и второй группы освободили от уплаты госпошлины за водительские права",
+    "date": "2027-01-01T19:47:33.17+06:00",
+    "og:title": "Людей с инвалидностью первой и второй группы освободили от уплаты госпошлины за водительские права",
+    "og:image": "http://opis-cdn.tinkoffjournal.ru/mercury/pvOrHw3ICn.prava-bez-poshliny.og_image.png",
+    "og:description": "На замене обычных пластиковых прав они могут сэкономить 4 000 ₽",
+    "og:url": "https://t-j.ru/news/prava-bez-poshliny/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "t-j.ru",
     "url": "https://t-j.ru/news/proezd-v-peterburge-podorozhal/",
     "title": "Проезд в Петербурге подорожал: поездка по «Подорожнику» — 75 ₽",
     "date": "2027-01-01T04:23:44.358+06:00",
@@ -3209,6 +3286,17 @@
     "og:image": "http://opis-cdn.tinkoffjournal.ru/mercury/diwpeloMfc.shtraf-za-narushenie-nalogov.og_image.png",
     "og:description": "Штрафы выросли в среднем в 2—3 раза",
     "og:url": "https://t-j.ru/news/shtraf-za-narushenie-nalogov/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "t-j.ru",
+    "url": "https://t-j.ru/news/util-sbor-2027/",
+    "title": "Полные ставки утильсбора на легковые машины выросли на 10%",
+    "date": "2027-01-01T19:47:33.218+06:00",
+    "og:title": "Полные ставки утильсбора на легковые машины выросли на 10%",
+    "og:image": "http://opis-cdn.tinkoffjournal.ru/mercury/EQiW25u984.util-sbor-2027.og_image.png",
+    "og:description": "Кто заплатит больше за ввоз машины и кому сохранят льготу",
+    "og:url": "https://t-j.ru/news/util-sbor-2027/",
     "og:type": "article"
   },
   {
@@ -4005,6 +4093,17 @@
   },
   {
     "hostname": "www.deskmodder.de",
+    "url": "https://www.deskmodder.de/blog/2027/01/01/exklusiv-cyberangriff-auf-bayerischen-rundfunk-ard-ki-plattform-aiditor-abgeschaltet/",
+    "title": "Exclusive: Cyberattack on Bayerischer Rundfunk – ARD-KI platform Aiditor shut down - Deskmodder.de",
+    "date": "2027-01-01T19:00:37.004+06:00",
+    "og:title": "Exklusiv: Cyberangriff auf Bayerischen Rundfunk – ARD-KI-Plattform Aiditor abgeschaltet",
+    "og:image": "https://www.deskmodder.de/blog/wp-content/uploads/2026/01/ard-symbolfoto-scaled.jpg",
+    "og:description": "Exklusiv: Cyberangriff auf den Bayerischen Rundfunk. Die innerhalb der ARD eingesetzte KI-Plattform Aiditor wurde nach einem Datenabfluss abgeschaltet.",
+    "og:url": "https://www.deskmodder.de/blog/2027/01/01/exklusiv-cyberangriff-auf-bayerischen-rundfunk-ard-ki-plattform-aiditor-abgeschaltet/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.deskmodder.de",
     "url": "https://www.deskmodder.de/blog/2027/01/01/home-assistant-2027-1-fernwaerme-fixkosten-und-native-bambu-lab-integration/",
     "title": "Home Assistant 2027.1: District heating, fixed costs and native Bambu Lab integration - Deskmodder.de",
     "date": "2027-01-01T12:31:04.616+06:00",
@@ -4023,6 +4122,17 @@
     "og:image": "https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo.jpg",
     "og:description": "Home Assistant OS 19.0 aktualisiert Linux und Docker, reduziert den Speicherbedarf und erweitert die Hardwareunterstützung für x86-64 und ARM.",
     "og:url": "https://www.deskmodder.de/blog/2027/01/01/home-assistant-os-19-0-neuer-linux-kernel-docker-update-und-kleinere-systemabbilder/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.deskmodder.de",
+    "url": "https://www.deskmodder.de/blog/2027/01/01/ki-setzt-verschluesselungsverfahren-unter-druck-nsa-fordert-schnellere-umstellung/",
+    "title": "AI puts encryption methods under pressure: NSA calls for faster changeover - Deskmodder.de",
+    "date": "2027-01-01T19:00:37.035+06:00",
+    "og:title": "KI setzt Verschlüsselungsverfahren unter Druck: NSA fordert schnellere Umstellung",
+    "og:image": "https://www.deskmodder.de/blog/wp-content/uploads/2027/01/christian-lue-e-23vt-0ak-unsplash-scaled.jpg",
+    "og:description": "Fortschritte in der KI-Forschung setzen etablierte Kryptografieverfahren unter Druck. US-Behörden fordern eine schnellere Umstellung auf quantenresistente Verfahren.",
+    "og:url": "https://www.deskmodder.de/blog/2027/01/01/ki-setzt-verschluesselungsverfahren-unter-druck-nsa-fordert-schnellere-umstellung/",
     "og:type": "article"
   },
   {
@@ -4390,6 +4500,17 @@
   },
   {
     "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/gemini-live-camera-fix-broken-things/",
+    "title": "I pointed Gemini Live's camera at some broken things around my house, and it showed me how to fix 3 of them",
+    "date": "2027-01-01T19:47:34.639+06:00",
+    "og:title": "I pointed Gemini Live's camera at some broken things around my house, and it showed me how to fix 3 of them",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/gemini-live-camera-featured-phone-by-pond.jpg?w=1600&h=900&fit=crop",
+    "og:description": "I couldn't even name the part I was holding. I just pointed Gemini Live's camera at it, asked \"What's this?\" and got a lot more than I expected.",
+    "og:url": "https://www.makeuseof.com/gemini-live-camera-fix-broken-things/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
     "url": "https://www.makeuseof.com/hdmi-splitter-dual-displays/",
     "title": "Want two displays? An HDMI splitter isn’t the answer",
     "date": "2027-01-01T13:12:42.014+06:00",
@@ -4408,6 +4529,17 @@
     "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/two-mac-minis-running-iperf3-over-wifi-898a9aa0350cf1c865f36489ed19ac6e.jpg?w=1600&h=900&fit=crop",
     "og:description": "Two Mac minis and a free utility showed me where my missing megabits were going.",
     "og:url": "https://www.makeuseof.com/home-network-speed-test/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/how-to-make-your-smart-home-lights-flash-when-someones-at-the-door-even-with-headphones-on/",
+    "title": "How to make your smart home lights flash when someone's at the door, even with headphones on",
+    "date": "2027-01-01T19:47:34.291+06:00",
+    "og:title": "How to make your smart home lights flash when someone's at the door, even with headphones on",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/smart-light-living-room.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "A shared app can turn a doorbell press into a bedroom alert, with Google's Pulse effect as a useful option.",
+    "og:url": "https://www.makeuseof.com/how-to-make-your-smart-home-lights-flash-when-someones-at-the-door-even-with-headphones-on/",
     "og:type": "article"
   },
   {
@@ -4445,6 +4577,17 @@
   },
   {
     "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/i-finally-understand-why-every-app-i-self-host-wants-postgresql/",
+    "title": "I finally understand why every app I self-host wants PostgreSQL",
+    "date": "2027-01-01T19:47:34.141+06:00",
+    "og:title": "I finally understand why every app I self-host wants PostgreSQL",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/nixos-linux-distro-fresh-installation-about-system-info.png?w=1600&h=900&fit=crop",
+    "og:description": "Why PostgreSQL powers so many self-hosted apps",
+    "og:url": "https://www.makeuseof.com/i-finally-understand-why-every-app-i-self-host-wants-postgresql/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
     "url": "https://www.makeuseof.com/i-put-linux-on-an-old-laptop-that-cant-run-windows-11-and-its-faster-than-the-day-i-bought-it/",
     "title": "I put Linux on an old laptop that can’t run Windows 11, and it’s faster than the day I bought it",
     "date": "2027-01-01T14:11:59.943+06:00",
@@ -4463,6 +4606,17 @@
     "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/12/dell-ultrawide-3.jpg?w=1600&h=900&fit=crop",
     "og:description": "It’s a bittersweet experience.",
     "og:url": "https://www.makeuseof.com/i-regret-buying-an-ultrawide-monitor/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/i-turned-off-windows-reserved-storage-on-a-256gb-laptop-then-let-the-next-big-update-install/",
+    "title": "I turned off Windows' reserved storage on a 256GB laptop, then let the next big update install",
+    "date": "2027-01-01T19:47:34.377+06:00",
+    "og:title": "I turned off Windows' reserved storage on a 256GB laptop, then let the next big update install",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-about-dialog-version-26h2-laptop-screen.jpg?w=1600&h=900&fit=crop",
+    "og:description": "It's not a good idea to leave it disabled.",
+    "og:url": "https://www.makeuseof.com/i-turned-off-windows-reserved-storage-on-a-256gb-laptop-then-let-the-next-big-update-install/",
     "og:type": "article"
   },
   {
@@ -4529,6 +4683,17 @@
     "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/08/netflix-logo-with-popcorn-cinema-ticket.jpg?w=1200&h=675&fit=crop",
     "og:description": "Kick back with the biggest hit movie of 2026, an extended cut of a thrilling horror movie, and a collection of classics.",
     "og:url": "https://www.makeuseof.com/netflix-films-january-1-3-frankenstein-spider-man-spielberg/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/neuromancer-3-body-problem-apple-netflix-sci-fi-january/",
+    "title": "Apple and Netflix are bringing two legendary sci-fi novels to life in January",
+    "date": "2027-01-01T19:47:34.503+06:00",
+    "og:title": "Apple and Netflix are bringing two legendary sci-fi novels to life in January",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/neuromancer_photo_010102-aa5880bc4b5280bc5b62ec833a22dbf5.jpg?w=1600&h=900&fit=crop",
+    "og:description": "Just when you're done binging the first, the second will be on your doorstep.",
+    "og:url": "https://www.makeuseof.com/neuromancer-3-body-problem-apple-netflix-sci-fi-january/",
     "og:type": "article"
   },
   {
@@ -4643,6 +4808,17 @@
   },
   {
     "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/this-open-source-gallery-app-is-what-i-wanted-google-photos-to-be/",
+    "title": "This open-source gallery app is what I wanted Google Photos to be",
+    "date": "2027-01-01T19:47:34.206+06:00",
+    "og:title": "This open-source gallery app is what I wanted Google Photos to be",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/lavender-photos-android.jpg?w=1600&h=900&fit=crop",
+    "og:description": "I don't see the point of living with the privacy nightmare of Google Photos when an open-source gallery app can take care of backups too.",
+    "og:url": "https://www.makeuseof.com/this-open-source-gallery-app-is-what-i-wanted-google-photos-to-be/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
     "url": "https://www.makeuseof.com/usb-devices-over-network-windows-pc/",
     "title": "I use USB devices without plugging them into my PC, and it feels like magic",
     "date": "2027-01-01T13:12:42.188+06:00",
@@ -4665,6 +4841,17 @@
   },
   {
     "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/use-old-usb-keyboard-as-windows-macropad/",
+    "title": "I finally found something useful to do with my old USB keyboard",
+    "date": "2027-01-01T19:47:34.433+06:00",
+    "og:title": "I finally found something useful to do with my old USB keyboard",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/nzxt-function-2-with-the-keyboard-backlit-and-arm-rest.jpg?w=1600&h=900&fit=crop",
+    "og:description": "A drawer relic just got a promotion.",
+    "og:url": "https://www.makeuseof.com/use-old-usb-keyboard-as-windows-macropad/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
     "url": "https://www.makeuseof.com/wanted-chrome-without-google-and-this-browser-is-the-closest/",
     "title": "I wanted Chrome without Google and this browser is the closest I've come",
     "date": "2027-01-01T13:12:41.805+06:00",
@@ -4672,6 +4859,17 @@
     "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/helium-browser.jpeg?w=1600&h=900&fit=crop",
     "og:description": "Helium beats Chrome for privacy without losing the features you like",
     "og:url": "https://www.makeuseof.com/wanted-chrome-without-google-and-this-browser-is-the-closest/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.makeuseof.com",
+    "url": "https://www.makeuseof.com/whole-house-surge-protector-furnace/",
+    "title": "I own a dozen surge protectors, and none of them protect my furnace",
+    "date": "2027-01-01T19:47:34.57+06:00",
+    "og:title": "I own a dozen surge protectors, and none of them protect my furnace",
+    "og:image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/11/gas-furnace-in-basement.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "One bolt of lightning in our cul-de-sac exposed a gap no power strip could cover.",
+    "og:url": "https://www.makeuseof.com/whole-house-surge-protector-furnace/",
     "og:type": "article"
   },
   {
@@ -4709,6 +4907,17 @@
   },
   {
     "hostname": "www.neowin.net",
+    "url": "https://www.neowin.net/editorials/remembering-microsoft-encarta-and-a-time-when-technology-did-just-enough/?utm_source=feedly",
+    "title": "Remembering Microsoft Encarta and a time when technology did just enough - Neowin",
+    "date": "2027-01-01T19:47:33.541+06:00",
+    "og:title": "Remembering Microsoft Encarta and a time when technology did just enough",
+    "og:image": "https://cdn.neowin.com/news/images/uploaded/2026/12/1798720468_encarta_full.webp",
+    "og:description": "Remember Microsoft Encarta? Join me as I look back at a time when the philosophy behind technology was a little different.",
+    "og:url": "https://www.neowin.net/editorials/remembering-microsoft-encarta-and-a-time-when-technology-did-just-enough/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.neowin.net",
     "url": "https://www.neowin.net/news/15-inch-macbook-pro-2019-is-now-considered-obsolete-by-apple/?utm_source=feedly",
     "title": "15-inch MacBook Pro (2019) is now considered \"obsolete\" by Apple - Neowin",
     "date": "2027-01-01T04:41:10.218+06:00",
@@ -4720,6 +4929,28 @@
   },
   {
     "hostname": "www.neowin.net",
+    "url": "https://www.neowin.net/news/apple-rewind-airpods-eating-storage-airdrop-on-android-and-siri-ai-limits/?utm_source=feedly",
+    "title": "Apple Rewind: AirPods eating storage, AirDrop on Android, and Siri AI limits - Neowin",
+    "date": "2027-01-01T19:47:33.39+06:00",
+    "og:title": "Apple Rewind: AirPods eating storage, AirDrop on Android, and Siri AI limits",
+    "og:image": "https://cdn.neowin.com/news/images/uploaded/2027/01/1798827085_apple_logo_2_full.webp",
+    "og:description": "Read how AirPods update consumed iPhone storage, controversial features, and iPhone rumors in the latest edition of Apple Rewind.",
+    "og:url": "https://www.neowin.net/news/apple-rewind-airpods-eating-storage-airdrop-on-android-and-siri-ai-limits/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.neowin.net",
+    "url": "https://www.neowin.net/news/cloudflare-shares-update-on-forced-withdrawal-of-free-1111-dns-resolver/?utm_source=feedly",
+    "title": "Cloudflare shares update on forced withdrawal of free 1.1.1.1 DNS resolver - Neowin",
+    "date": "2027-01-01T19:47:33.6+06:00",
+    "og:title": "Cloudflare shares update on forced withdrawal of free 1.1.1.1 DNS resolver",
+    "og:image": "https://cdn.neowin.com/news/images/uploaded/2025/08/1756420797_cloudflare_full.webp",
+    "og:description": "Cloudflare has provided an update on the forced withdrawal of its popular free 1.1.1.1 DNS resolver. The news will surely be appreciated by those impacted by it.",
+    "og:url": "https://www.neowin.net/news/cloudflare-shares-update-on-forced-withdrawal-of-free-1111-dns-resolver/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.neowin.net",
     "url": "https://www.neowin.net/news/co-op-heist-fps-payday-3-is-free-to-claim-on-the-epic-games-store/?utm_source=feedly",
     "title": "Co-op heist FPS Payday 3 is free to claim on the Epic Games Store - Neowin",
     "date": "2027-01-01T04:41:10.507+06:00",
@@ -4727,6 +4958,17 @@
     "og:image": "https://cdn.neowin.com/news/images/uploaded/2026/12/1798717692_payday-3-xcwwt_full.webp",
     "og:description": "Epic Games Store ends its 2026 holiday giveaways streak with Payday 3, which is free to claim for the next week.",
     "og:url": "https://www.neowin.net/news/co-op-heist-fps-payday-3-is-free-to-claim-on-the-epic-games-store/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.neowin.net",
+    "url": "https://www.neowin.net/news/google-messages-keeps-receiving-same-text-apple-imessage-maybe-affected-too/?utm_source=feedly",
+    "title": "Google Messages keeps receiving same text, Apple iMessage maybe affected too - Neowin",
+    "date": "2027-01-01T19:47:33.284+06:00",
+    "og:title": "Google Messages keeps receiving same text, Apple iMessage maybe affected too",
+    "og:image": "https://cdn.neowin.com/news/images/uploaded/2025/07/1751404711_messages-imessage_full.webp",
+    "og:description": "There is an ongoing issue affecting Google Messages wherein users report they keep receiving the same text. Here's what we know.",
+    "og:url": "https://www.neowin.net/news/google-messages-keeps-receiving-same-text-apple-imessage-maybe-affected-too/",
     "og:type": "article"
   },
   {
@@ -4968,6 +5210,17 @@
     "og:title": "",
     "og:image": "https://www.opennet.ru/opennet_192tg.png",
     "og:description": "Каталог  Flathub , позиционируемый как независимая от отдельных поставщиков площадка для распространения пакетов в формате Flatpak,  опубликовал  статистику за 2026 год, в соответствии с которой за год было совершено 523.2 миллионов загрузок и 1.056 миллиардов обновлений программ.  По сравнению с  2025 годом , число загрузок увеличилось на 19%, а обновлений на 45%. Число размещённых в каталоге приложений достигло 3878, из которых 626 добавлено в 2026 году",
+    "og:url": "",
+    "og:type": ""
+  },
+  {
+    "hostname": "www.opennet.ru",
+    "url": "https://www.opennet.ru/opennews/art.shtml?num=67053",
+    "title": "Уязвимости в Vim и Emacs, приводящие к выполнению кода при открытии вредоносных файлов",
+    "date": "2027-01-01T19:47:35.726+06:00",
+    "og:title": "",
+    "og:image": "https://www.opennet.ru/opennet_192tg.png",
+    "og:description": "В текстовом редакторе Vim выявлена  уязвимость  ( CVE-2026-160591 ),  приводящая  к выполнению кода при открытии  специально оформленного  файла. Для эксплуатации достаточно просто отрыть файл в редакторе, без необходимости осуществления каких-либо действий",
     "og:url": "",
     "og:type": ""
   },
@@ -5577,6 +5830,17 @@
     "og:type": "article"
   },
   {
+    "hostname": "www.slrlounge.com",
+    "url": "https://www.slrlounge.com/how-to-become-a-wedding-photographer-in-one-year/",
+    "title": "How To Become A Wedding Photographer ... In One Year (Updated)",
+    "date": "2027-01-01T19:47:35.845+06:00",
+    "og:title": "How To Become A Wedding Photographer ... In One Year (Updated)",
+    "og:image": "https://www.slrlounge.com/wp-content/uploads/2019/03/wedding-photography-assistant.png",
+    "og:description": "Have you ever considered jumping into wedding photography but weren't sure where to start? Follow this guide to get your wedding photography career up and going within one year.",
+    "og:url": "https://www.slrlounge.com/how-to-become-a-wedding-photographer-in-one-year/",
+    "og:type": "article"
+  },
+  {
     "hostname": "www.softportal.com",
     "url": "https://www.softportal.com/software-48227-numbuster.html",
     "title": "NumBuster (apk) – Скачать для Android",
@@ -5644,6 +5908,17 @@
   },
   {
     "hostname": "www.thewindowsclub.com",
+    "url": "https://www.thewindowsclub.com/game-running-in-background-but-wont-open-in-windows-11",
+    "title": "Game running in background but won't open in Windows 11",
+    "date": "2027-01-01T19:47:33.691+06:00",
+    "og:title": "Game running in background but won't open in Windows 11",
+    "og:image": "https://www.thewindowsclub.com/wp-content/uploads/2026/12/Game-running-in-background-but-wont-open.png",
+    "og:description": "If the game is running in background but won't open on your Windows 11 PC, it might have misconfigured settings. These fixes will help you.",
+    "og:url": "https://www.thewindowsclub.com/game-running-in-background-but-wont-open-in-windows-11",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.thewindowsclub.com",
     "url": "https://www.thewindowsclub.com/multiple-nvidia-tray-icons-in-windows",
     "title": "Multiple NVIDIA tray icons in Windows 11",
     "date": "2027-01-01T04:41:10.877+06:00",
@@ -5688,6 +5963,17 @@
   },
   {
     "hostname": "www.thurrott.com",
+    "url": "https://www.thurrott.com/cloud/web-browsers/345436/new-year-new-web-browser",
+    "title": "New Year, New Web Browser? - Thurrott.com",
+    "date": "2027-01-01T19:47:33.795+06:00",
+    "og:title": "New Year, New Web Browser?",
+    "og:image": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2027/01/ladybird-alpha-thumb.jpg",
+    "og:description": "Ladybird is an experimental new web browser that doesn't rely on existing web rendering engines. It's available now for Windows in alpha form.",
+    "og:url": "https://www.thurrott.com/cloud/web-browsers/345436/new-year-new-web-browser",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.thurrott.com",
     "url": "https://www.thurrott.com/podcasts/345382/first-ring-daily-2072-the-end-is-year",
     "title": "First Ring Daily 2072: The End is Year - Thurrott.com",
     "date": "2027-01-01T04:41:11.806+06:00",
@@ -5706,6 +5992,28 @@
     "og:image": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/win11-wish-list.jpg",
     "og:description": "Turning to the coming year, I hope too see a more meaningful and impactful set of improvements to Windows 11 in 2027.",
     "og:url": "https://www.thurrott.com/windows/windows-11/345384/a-windows-11-wish-list-for-2027",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.thurrott.com",
+    "url": "https://www.thurrott.com/windows/windows-11/345403/hp-omnibook-5-review-wildcat-lake-comes-for-the-macbook-neo",
+    "title": "HP OmniBook 5 Review: Wildcat Lake Comes For the MacBook Neo ⭐ - Thurrott.com",
+    "date": "2027-01-01T19:47:34.042+06:00",
+    "og:title": "HP OmniBook 5 Review: Wildcat Lake Comes For the MacBook Neo ⭐",
+    "og:image": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/hpob5-front.jpg",
+    "og:description": "The HP OmniBook 5 is a delightful entry-level laptop with premium good looks, superior battery life, and an incredible OLED display.",
+    "og:url": "https://www.thurrott.com/windows/windows-11/345403/hp-omnibook-5-review-wildcat-lake-comes-for-the-macbook-neo",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.windowscentral.com",
+    "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-ai-chiefs-insane-2027-predictions-political-movements-for-ai-rights-killing-tax-for-the-bottom-50-percent",
+    "title": "Microsoft AI chief's insane 2027 predictions: political movements for AI welfare, killing tax for the \"bottom 50%,\" and robots taking your job. Happy New Year! | Windows Central",
+    "date": "2027-01-01T19:47:33.958+06:00",
+    "og:title": "Microsoft AI chief predicts you'll campaign for \"AI rights\" in 2027",
+    "og:image": "https://cdn.mos.cms.futurecdn.net/uKWSTvcMrJ5rgbUnStg4ci-1024-80.jpg",
+    "og:description": "Microsoft's AI \"CEO\" Mustafa Suleyman offered some juvenile 2027 predictions to cap off the year, with the adolescent fantasy of an AI civil rights movement.",
+    "og:url": "https://www.windowscentral.com/artificial-intelligence/microsoft-ai-chiefs-insane-2027-predictions-political-movements-for-ai-rights-killing-tax-for-the-bottom-50-percent",
     "og:type": "article"
   },
   {
@@ -5761,6 +6069,17 @@
     "og:image": "https://www.windowslatest.com/wp-content/uploads/2027/01/Microsoft-struggles-with-the-last-mile-of-product-launches.jpg",
     "og:description": "Microsoft is retiring Teams Communities, and ex-Microsoft engineer Miguel de Icaza says it does the engineering but fumbles the launch.",
     "og:url": "https://www.windowslatest.com/2027/01/01/microsoft-really-struggles-on-the-last-mile-of-product-launches-says-an-ex-microsoft-distinguished-engineer-as-teams-discord-rival-joins-windows-phone/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.windowslatest.com",
+    "url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/",
+    "title": "Windows 11 27H2 adds a new system requirement for quantum-resistant security, but it's optional for now and planned as default on new PCs in 2028",
+    "date": "2027-01-01T19:47:33.473+06:00",
+    "og:title": "Windows 11 27H2 adds a new system requirement for quantum-resistant security, but it's optional for now and planned as default on new PCs in 2028",
+    "og:image": "https://www.windowslatest.com/wp-content/uploads/2027/01/Windows-11-27H2-new-hardware-requirement.jpg",
+    "og:description": "Windows 11 won’t get a strict new hardware requirement for post-quantum cryptography (PQC) in 2027, but there’s a good chance Microsoft will turn it on by default for Secure Boot on PCs in 2028. “For the next Windows feature update, Secure Boot support for PQC is an optional configuration for hardware manufacturers,” Microsoft explained in […]",
+    "og:url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/",
     "og:type": "article"
   },
   {
@@ -5897,6 +6216,17 @@
   },
   {
     "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/chatgpt-claude-gemini-website-advice/",
+    "title": "I asked ChatGPT, Gemini, and Claude to roast my website, but the one that won me over gave me a plan",
+    "date": "2027-01-01T19:47:34.806+06:00",
+    "og:title": "I asked ChatGPT, Gemini, and Claude to roast my website, but the one that won me over gave me a plan",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/a-laptop-showing-the-chatgpt-gemini-and-claude-websites.jpg?w=1600&h=900&fit=crop",
+    "og:description": "The tool that gave me the most help wasn't the one that I was expecting.",
+    "og:url": "https://www.xda-developers.com/chatgpt-claude-gemini-website-advice/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
     "url": "https://www.xda-developers.com/codex-fixed-my-broken-raspberry-pi-dns-server-over-ssh/",
     "title": "Codex fixed my broken Raspberry Pi DNS server over SSH, and I barely had to touch it",
     "date": "2027-01-01T13:19:07.82+06:00",
@@ -5904,6 +6234,17 @@
     "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/codex-fix-server.jpg?w=1600&h=900&fit=crop",
     "og:description": "It traced a port conflict, restored Unbound as Pi-hole’s upstream resolver, then verified DNS across the LAN.",
     "og:url": "https://www.xda-developers.com/codex-fixed-my-broken-raspberry-pi-dns-server-over-ssh/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/delaying-windows-update-by-two-weeks-smartest-default-set-this-year/",
+    "title": "Delaying every Windows update by two weeks is the smartest default I've set this year",
+    "date": "2027-01-01T19:47:34.889+06:00",
+    "og:title": "Delaying every Windows update by two weeks is the smartest default I've set this year",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/delay-windows-update-by-two-weeks.png?w=1600&h=900&fit=crop",
+    "og:description": "A simple two-week delay can save you from a lot of unnecessary hassle down the line.",
+    "og:url": "https://www.xda-developers.com/delaying-windows-update-by-two-weeks-smartest-default-set-this-year/",
     "og:type": "article"
   },
   {
@@ -5941,6 +6282,17 @@
   },
   {
     "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/firefox-still-does-three-things-chrome-wont-and-theyre-why-i-switched-back/",
+    "title": "Firefox still does three things Chrome won't, and they're why I switched back",
+    "date": "2027-01-01T19:47:35.094+06:00",
+    "og:title": "Firefox still does three things Chrome won't, and they're why I switched back",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/mozilla-firefox-switching-ccc06d5b2322a6f112dee80069ddbe85.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "Farewell Chrome. You can keep Gemini!",
+    "og:url": "https://www.xda-developers.com/firefox-still-does-three-things-chrome-wont-and-theyre-why-i-switched-back/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
     "url": "https://www.xda-developers.com/flashed-esphome-cheap-tuya-smart-plugs-over-wi-fi-no-soldering-or-screwdriver/",
     "title": "I flashed ESPHome onto my cheap Tuya smart plugs over Wi-Fi, no soldering or screwdriver needed",
     "date": "2027-01-01T13:19:08.503+06:00",
@@ -5959,6 +6311,17 @@
     "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/angled-close-up-of-a-macbook-displaying-pomelo-s-magazine-style-portfolio-with-gadget-cutouts-211c066075470276e293c5a9274ba7f9.jpeg?w=1600&h=900&fit=crop",
     "og:description": "Turns out my vibe coding was missing a little more of the vibe",
     "og:url": "https://www.xda-developers.com/found-a-tool-that-promises-to-de-claude-websites-so-gave-it-one-built-by-claude-code/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/free-open-source-apps-install-on-new-windows-pc-before-anything-else/",
+    "title": "5 free open-source apps I install on every new Windows PC before I do anything else",
+    "date": "2027-01-01T19:47:35.445+06:00",
+    "og:title": "5 free open-source apps I install on every new Windows PC before I do anything else",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docfetcher-libreoffice-lenovo-legion.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "A fresh Windows PC deserves better than the usual software clutter.",
+    "og:url": "https://www.xda-developers.com/free-open-source-apps-install-on-new-windows-pc-before-anything-else/",
     "og:type": "article"
   },
   {
@@ -6128,6 +6491,28 @@
   },
   {
     "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/put-batocera-usb-stick-any-pc-house-turns-into-retro-console/",
+    "title": "I put Batocera on a USB stick, and any PC in my house turns into a retro console",
+    "date": "2027-01-01T19:47:35.353+06:00",
+    "og:title": "I put Batocera on a USB stick, and any PC in my house turns into a retro console",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/batocera-featured-77e52e6e9be54338d3fbbe3855f37d9a.jpg?w=1600&h=900&fit=crop",
+    "og:description": "A retro gaming experience I can take anywhere",
+    "og:url": "https://www.xda-developers.com/put-batocera-usb-stick-any-pc-house-turns-into-retro-console/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/radio-stations-keep-every-song-at-the-same-volume-and-replaygain-did-the-same-for-my-music-library/",
+    "title": "Radio stations keep every song at the same volume, and ReplayGain did the same for my music library",
+    "date": "2027-01-01T19:47:35.271+06:00",
+    "og:title": "Radio stations keep every song at the same volume, and ReplayGain did the same for my music library",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/foobar-replay-gain-settings.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "Your music library doesn't need re-mastering to sound consistent, just ReplayGain tags",
+    "og:url": "https://www.xda-developers.com/radio-stations-keep-every-song-at-the-same-volume-and-replaygain-did-the-same-for-my-music-library/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
     "url": "https://www.xda-developers.com/replaced-claude-with-gemini-chatgpt-grok-for-month-one-was-clear-winner/",
     "title": "I replaced Claude with Gemini, ChatGPT, and Grok for a month and one was the clear winner",
     "date": "2027-01-01T13:27:44.586+06:00",
@@ -6139,6 +6524,17 @@
   },
   {
     "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/replaced-my-notion-databases-with-obsidian-bases-my-notes-stayed-as-plain-files/",
+    "title": "I replaced my Notion databases with Obsidian Bases, and my notes stayed as plain files",
+    "date": "2027-01-01T19:47:35.532+06:00",
+    "og:title": "I replaced my Notion databases with Obsidian Bases, and my notes stayed as plain files",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/obsidian-bases-running-on-windows.jpg?w=1600&h=900&fit=crop",
+    "og:description": "All the structure without the lock-in",
+    "og:url": "https://www.xda-developers.com/replaced-my-notion-databases-with-obsidian-bases-my-notes-stayed-as-plain-files/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
     "url": "https://www.xda-developers.com/replaced-notion-free-anytype-my-notes-work-offline/",
     "title": "I replaced Notion with free Anytype, and my notes finally work offline",
     "date": "2027-01-01T13:19:06.487+06:00",
@@ -6146,6 +6542,28 @@
     "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/anytype-mac.jpg?w=1600&h=900&fit=crop",
     "og:description": "Offline access should be the default",
     "og:url": "https://www.xda-developers.com/replaced-notion-free-anytype-my-notes-work-offline/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/reuse-old-sata-drives-save-nvme-space/",
+    "title": "Every empty SATA port on your motherboard is worth filling with the old drives you were about to throw out",
+    "date": "2027-01-01T19:47:35.184+06:00",
+    "og:title": "Every empty SATA port on your motherboard is worth filling with the old drives you were about to throw out",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2025/05/plastic-storage-with-old-hard-drives.jpg?w=1600&h=900&fit=crop",
+    "og:description": "It's all fun and games until one drive stops spinning",
+    "og:url": "https://www.xda-developers.com/reuse-old-sata-drives-save-nvme-space/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/router-auto-wi-fi-channel-week-test/",
+    "title": "I let my router choose its own Wi-Fi channel for a week, and every switch kicked my devices off",
+    "date": "2027-01-01T19:47:35.629+06:00",
+    "og:title": "I let my router choose its own Wi-Fi channel for a week, and every switch kicked my devices off",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/gaming-router-side-4x3-d180ae59564a152986902f5b9b9c2f79.jpg?w=1600&h=900&fit=crop",
+    "og:description": "It kept going back to the channel that caused it.",
+    "og:url": "https://www.xda-developers.com/router-auto-wi-fi-channel-week-test/",
     "og:type": "article"
   },
   {
@@ -6249,6 +6667,17 @@
   },
   {
     "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/unplugged-internet-smart-devices-still-worked/",
+    "title": "I unplugged my internet to see which smart devices still worked, and this added a new expected buying rule",
+    "date": "2027-01-01T19:47:34.719+06:00",
+    "og:title": "I unplugged my internet to see which smart devices still worked, and this added a new expected buying rule",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/img20261230235346-jpg-779079679a53f99aff53c12a0b14624c.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "The label I trust was right. It just wasn't enough.",
+    "og:url": "https://www.xda-developers.com/unplugged-internet-smart-devices-still-worked/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
     "url": "https://www.xda-developers.com/watched-same-movie-hdr-sdr-sometimes-simpler-format-looked-better/",
     "title": "I watched the same movie in HDR and SDR, and sometimes the simpler format looked better",
     "date": "2027-01-01T13:19:08.712+06:00",
@@ -6267,6 +6696,17 @@
     "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/01/hisense-tv-header-1.jpg?w=1600&h=900&fit=crop",
     "og:description": "Remember when smart features worked for us, instead of against us?",
     "og:url": "https://www.xda-developers.com/why-i-stopped-buying-smart-tvs-and-what-i-bought-instead/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.xda-developers.com",
+    "url": "https://www.xda-developers.com/why-stopped-logging-hotel-wifi-every-device-what-use-instead/",
+    "title": "Why I stopped logging into hotel Wi-Fi on every device, and what I use instead",
+    "date": "2027-01-01T19:47:35.013+06:00",
+    "og:title": "Why I stopped logging into hotel Wi-Fi on every device, and what I use instead",
+    "og:image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/img20261229154437-jpg.jpeg?w=1600&h=900&fit=crop",
+    "og:description": "No more fumbling around in a hotel room",
+    "og:url": "https://www.xda-developers.com/why-stopped-logging-hotel-wifi-every-device-what-use-instead/",
     "og:type": "article"
   },
   {
